@@ -1,0 +1,1 @@
+# Task: Insert Classification Addiction Image into Portfolio\n\n## Steps:\n- [x] Copy image to images/classification-addiction.jpg\n- [x] Edit index.html: Replace pic03.jpg with classification-addiction.jpg in Classification post\n- [x] Verify by opening index.html\n- [x] Mark complete\n\n**Status:** Complete ✅\n\nAll changes implemented successfully.

@@ -1,0 +1,1 @@
+# Task: Insert Data Cleaning Excel Image\n\n## Steps:\n- [x] Copy image to images/data-cleaning-excel.jpg\n- [x] Edit index.html: Replace pic02.jpg with data-cleaning-excel.jpg\n- [x] Verify\n- [x] Complete\n\n**Status:** Complete ✅\n\nAll portfolio images updated: Featured (SQL/PBI), Data Cleaning (Excel), Classification (Python).
